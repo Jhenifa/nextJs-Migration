@@ -13,7 +13,7 @@ export default function NavBar({ children }) {
 		<div className="min-h-screen bg-gradient-to-br from-blue-100 to-white">
 			<nav className="flex justify-between items-center p-6 shadow-md bg-white sticky top-0 z-50">
 				<h1 className="text-2xl font-bold text-blue-700">
-					<Link to="/">JoshuaTodos</Link>
+					<Link to="/">Janice List</Link>
 				</h1>
 				<div className="hidden md:flex space-x-6 text-gray-700">
 					<a href="#features" className="cursor-pointer px-4 py-2 rounded-md">
